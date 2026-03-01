@@ -1,0 +1,23 @@
+{
+  "name": "@codebase-atlas/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "bin": {
+    "codebase-atlas": "./dist/index.cjs"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup --config tsup.config.ts",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@codebase-atlas/analyzer": "workspace:*",
+    "@codebase-atlas/shared": "workspace:*",
+    "commander": "^13.1.0"
+  }
+}

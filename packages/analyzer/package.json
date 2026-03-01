@@ -1,0 +1,22 @@
+{
+  "name": "@codebase-atlas/analyzer",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm",
+    "lint": "eslint src test --ext .ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@codebase-atlas/shared": "workspace:*",
+    "fast-glob": "^3.3.3",
+    "ts-morph": "^25.0.1",
+    "typescript": "^5.8.2"
+  }
+}
